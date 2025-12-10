@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+
+   <head>
+    <title>PCU Enrollment Form</title>
+   </head>
+   <body>
+   </body>
+
+   <hr>
+<br>
+
+<form>
+    <label for ="Student Name">Student Name:</label>
+    <input type="text" id="Student Name" placeholder="Student Name">
+    <br>
+    <label for ="Password">PASSWORD:</label>
+    <input type="password" id="Password" placeholder="Password">
+    <br>
+</form>
+</html>

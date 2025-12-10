@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+   <head>
+    <title>PCU Enrollment Form</title>
+<center>  <img src="PCU Logo.jpg"</center>   
+   </head>
+<style>
+body {
+  background-color: hsl(208, 69%, 50%);
+   
+}
+form{
+flex-direction: column;
+    display: flex;   
+    width: 300px;
+}
+input[type="submit"],
+input[type="reset"] {
+    font-size:20px;>
+}
+</style>
+<body>
+
+<center><h1>PCU Enrollment Form</h1></center>
+<br>
+
+<form>
+    <label for ="Student ID Number">Student ID Number:</label>
+    <input type="text" id="Student ID Number" placeholder="Student ID Number">
+    <br>
+    <label for ="Name of Student">Name of Student:</label>
+    <input type="Name of Student" id="Name of Student" placeholder="Name of Student">
+    <br>
+    <label for ="Age">Age:</label>
+    <input type="Age" id="Age" placeholder="Age">
+    <br>
+    <label for ="Email">Email:</label>
+    <input type="Email" id="Email" placeholder="Email">
+    <br>
+    <label for ="Type of Student(Old, New, Transferee)">Type of Student(Old, New, Transferee):</label>
+    <input type="Type of Student(Old, New, Transferee)" id="Type of Student(Old, New, Transferee)" placeholder="Type of Student(Old, New, Transferee)">
+    <br>
+</form>
+
+<h2>Course</h2>
+
+    <input type="radio" id="BSIT" name="course" value="BSIT">
+    <label for="BSIT">BSIT</label>
+    <input type="radio" id="BSCS" name="course" value="BSCS">
+    <label for="BSCS">BSCS</label>
+    <input type="radio" id="BSCPE" name="course" value="BSCPE">
+    <label for="BSCPE">BSCPE</label>
+<br>
+    <input type="submit" value="submit">
+    <input type="reset" value="reset">
+    <br>
+
+</body>
+</html>
